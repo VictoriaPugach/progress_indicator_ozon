@@ -1,8 +1,8 @@
 {
   "private": true,
   "scripts": {
-    "css": "sass styles.scss styles.css",
-    "css:watch": "sass --watch styles.scss styles.css"
+    "css": "sass --no-source-map styles.scss styles.css",
+    "css:watch": "sass --no-source-map --watch styles.scss styles.css"
   },
   "devDependencies": {
     "sass": "^1.77.0"
