@@ -88,7 +88,10 @@ $progress-spin-period: 1.4s;
 
 .ring__value {
   stroke: #2962ff;
+  stroke-linecap: butt;
 }
+
+$control-w: 51px;
 
 .controls-panel {
   flex: 1;
@@ -96,8 +99,16 @@ $progress-spin-period: 1.4s;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 22px;
   padding: 8px 16px 40px;
+}
+
+.controls-panel__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: fit-content;
+  max-width: 100%;
+  gap: 22px;
 }
 
 .control-row {
@@ -107,7 +118,7 @@ $progress-spin-period: 1.4s;
   justify-content: flex-start;
   gap: 12px;
   width: 100%;
-  max-width: 220px;
+  min-width: 0;
 }
 
 .control-row__label {
@@ -116,14 +127,16 @@ $progress-spin-period: 1.4s;
 }
 
 .input-pill {
-  width: 72px;
-  height: 36px;
+  box-sizing: border-box;
+  width: $control-w;
+  min-width: $control-w;
+  height: 31px;
   margin: 0;
-  padding: 0 8px;
+  padding: 0 4px;
   border: 1px solid #000;
   border-radius: 999px;
   font: inherit;
-  font-size: 15px;
+  font-size: 13px;
   text-align: center;
   background: #fff;
   appearance: textfield;
@@ -137,7 +150,7 @@ $progress-spin-period: 1.4s;
 
 .toggle {
   position: relative;
-  width: 51px;
+  width: $control-w;
   height: 31px;
   flex-shrink: 0;
   cursor: pointer;

@@ -16,30 +16,32 @@
           <svg class="ring" viewBox="0 0 100 100" aria-hidden="true">
             <g transform="rotate(-90 50 50)">
               <circle class="ring__track" cx="50" cy="50" r="42" fill="none" stroke-width="8"/>
-              <circle class="ring__value" cx="50" cy="50" r="42" fill="none" stroke-width="8" stroke-linecap="round"/>
+              <circle class="ring__value" cx="50" cy="50" r="42" fill="none" stroke-width="8"/>
             </g>
           </svg>
         </div>
       </div>
     </div>
     <div class="controls-panel">
-      <div class="control-row">
-        <input class="input-pill" id="ctrl-value" type="number" min="0" max="100" value="100" inputmode="numeric">
-        <label class="control-row__label" for="ctrl-value">Value</label>
-      </div>
-      <div class="control-row">
-        <label class="toggle">
-          <input class="toggle__input" id="ctrl-animate" type="checkbox">
-          <span class="toggle__ui"></span>
-        </label>
-        <label class="control-row__label" for="ctrl-animate">Animate</label>
-      </div>
-      <div class="control-row">
-        <label class="toggle">
-          <input class="toggle__input" id="ctrl-hide" type="checkbox">
-          <span class="toggle__ui"></span>
-        </label>
-        <label class="control-row__label" for="ctrl-hide">Hide</label>
+      <div class="controls-panel__inner">
+        <div class="control-row">
+          <input class="input-pill" id="ctrl-value" type="number" min="0" max="100" value="100" inputmode="numeric">
+          <label class="control-row__label" for="ctrl-value">Value</label>
+        </div>
+        <div class="control-row">
+          <label class="toggle">
+            <input class="toggle__input" id="ctrl-animate" type="checkbox">
+            <span class="toggle__ui"></span>
+          </label>
+          <label class="control-row__label" for="ctrl-animate">Animate</label>
+        </div>
+        <div class="control-row">
+          <label class="toggle">
+            <input class="toggle__input" id="ctrl-hide" type="checkbox">
+            <span class="toggle__ui"></span>
+          </label>
+          <label class="control-row__label" for="ctrl-hide">Hide</label>
+        </div>
       </div>
     </div>
   </div>
