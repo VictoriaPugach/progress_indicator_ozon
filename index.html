@@ -7,6 +7,41 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<div class="app">
+  <h1 class="title">Progress</h1>
+  <div class="main">
+    <div class="progress-panel">
+      <div class="ring-wrap">
+        <svg class="ring" viewBox="0 0 100 100" aria-hidden="true">
+          <g transform="rotate(-90 50 50)">
+            <circle class="ring__track" cx="50" cy="50" r="42" fill="none" stroke-width="8"/>
+            <circle class="ring__value" cx="50" cy="50" r="42" fill="none" stroke-width="8" stroke-linecap="round"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+    <div class="controls-panel">
+      <div class="control-row">
+        <input class="input-pill" type="number" min="0" max="100" value="100" inputmode="numeric">
+        <span class="control-row__label">Value</span>
+      </div>
+      <div class="control-row">
+        <label class="toggle">
+          <input class="toggle__input" type="checkbox" checked>
+          <span class="toggle__ui"></span>
+        </label>
+        <span class="control-row__label">Animate</span>
+      </div>
+      <div class="control-row">
+        <label class="toggle">
+          <input class="toggle__input" type="checkbox">
+          <span class="toggle__ui"></span>
+        </label>
+        <span class="control-row__label">Hide</span>
+      </div>
+    </div>
+  </div>
+</div>
 <script src="main.js"></script>
 </body>
 </html>
